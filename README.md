@@ -1,8 +1,18 @@
 # GridCast GB
 
+![Python](https://img.shields.io/badge/Python-3-blue.svg)
+
 Half-hourly electricity demand forecasting for Great Britain using National Energy System Operator (NESO) open data.
 
 The baseline in this project matters as much as the model. Electricity demand has strong daily and weekly structure, so a model that cannot beat “use the same half-hour from yesterday” has not earned much complexity.
+
+## Tech stack
+
+- Python (scikit-learn `HistGradientBoosting` for the forecaster)
+- FastAPI and Uvicorn for the serving API
+- Docker for the API container
+- pytest and Ruff for tests and linting
+- GitHub Actions for CI
 
 ## Data path
 
